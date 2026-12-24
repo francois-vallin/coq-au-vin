@@ -42,17 +42,22 @@ Utiliser uniquement le combustible autorisé par le fabricant de l'appareil. Le 
 
 ## Préparation
 
-### Mariner
+### Marinade au vin rouge
 
-Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 h au frais. 
+Découper la volaille si nécessaire.
+
+Mettre les morceaux de volaille dans un récipient avec le vin rouge, les carottes, les échalotes, l’ail et le bouquet garni. Laisser mariner pendant 4 à 12 h.
+
+Préparer la marinade dans un récipient alimentaire non réactif, couvert. Maintenir au réfrigérateur à 4 °C maximum. Égoutter et éponger la viande avant la saisie. Ne jamais réutiliser une marinade ayant touché la viande crue sans la porter à ébullition.
+
+Réserver le vin et les légumes.
 
 ### Saisir et mouiller
 
-1. Égoutter et éponger les morceaux.
-2. Faire revenir les lardons ; réserver.
-3. Saisir la volaille par petites fournées, sans entasser les morceaux. Réserver les morceaux.
-4. Ajouter les légumes, puis la farine ; cuire une minute.
-5. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
+1. Faire revenir les lardons ; réserver.
+1. Saisir la volaille par petites fournées, sans entasser les morceaux. Réserver les morceaux.
+1. Ajouter les légumes, puis la farine ; cuire une minute.
+1. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
 
 ### Braiser
 
