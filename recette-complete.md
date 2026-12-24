@@ -4,7 +4,7 @@
 
 **Marinade :** 4 à 12 h · **Cuisson :** 2 h 30 à 3 h · **Repos :** 15 min
 
-## Ingrédients — 6 à 8 personnes
+## Ingrédients
 
 ### Base
 
@@ -23,7 +23,7 @@
 - 2 cl de marc de Bourgogne pour le flambage ;
 - 250 ml de fond de volaille, selon la réduction recherchée.
 
-### Combustible
+## Matériel et combustible
 
 Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une chaleur douce pendant 4 heures.
 
@@ -31,7 +31,7 @@ Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une 
 
 ### 1. Mariner et préparer le foyer
 
-Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. 
+Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 h au frais. 
 
 Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
 Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage. Préparer une réserve de combustible et éviter de poser la cocotte sur un feu instable ou chargé de fumée.
@@ -40,7 +40,7 @@ Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généra
 
 1. Égoutter et éponger les morceaux.
 2. Faire revenir les lardons ; réserver.
-3. Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
+3. Saisir la volaille par petites fournées, sans entasser les morceaux. Réserver les morceaux.
 4. Ajouter les légumes, puis la farine ; cuire une minute.
 5. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
 
@@ -54,7 +54,7 @@ Poêler séparément champignons et oignons grelots au beurre. Les incorporer av
 
 ### 5. Finaliser
 
-Retirer la viande et réduire la sauce à proximité de la zone chaude, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 minutes. Servir avec pommes vapeur, pâtes fraîches ou purée.
+Retirer la viande et réduire la sauce à proximité de la zone chaude, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 min. Servir avec pommes vapeur, pâtes fraîches ou purée.
 
 ## Sécurité du foyer
 
