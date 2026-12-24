@@ -1,6 +1,6 @@
 ## Préparation
 
-### Mariner et préparer le foyer
+### Mariner
 
 Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni {{ var:marinade }} au frais. 
 
@@ -14,7 +14,7 @@ Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bou
 
 ### Braiser
 
-Amener doucement au frémissement puis réduire la chaleur selon l'appareil choisi. Cuire {{ var:cuisson }} sous couvercle. La sauce doit faire des bulles lentes ; éviter une ébullition forte.
+Amener doucement au frémissement puis réduire la chaleur selon l'appareil choisi. Cuire {{ var:cuisson }} sous couvercle. Vérifier au moins 74 °C à cœur dans les morceaux les plus épais. La sauce doit faire des bulles lentes ; éviter une ébullition forte.
 
 ### Gérer la garniture
 
