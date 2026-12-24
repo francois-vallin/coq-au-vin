@@ -1,4 +1,4 @@
-## Ingrédients — 6 à 8 personnes
+## Ingrédients
 
 ### Base
 
@@ -17,6 +17,6 @@
 - 2 cl de marc de Bourgogne pour le flambage ;
 - 250 ml de fond de volaille, selon la réduction recherchée.
 
-### Combustible
+## Matériel et combustible
 
 Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une chaleur douce pendant 4 heures.
