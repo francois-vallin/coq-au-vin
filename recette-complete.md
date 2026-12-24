@@ -61,7 +61,7 @@ Utiliser uniquement le combustible autorisé par le fabricant de l'appareil. Le 
 
 ## Préparation
 
-### Mariner et préparer le foyer
+### Mariner
 
 Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 h au frais. 
 
@@ -75,7 +75,7 @@ Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bou
 
 ### Braiser
 
-Amener doucement au frémissement puis réduire la chaleur selon l'appareil choisi. Cuire 2 h 30 à 3 h sous couvercle. La sauce doit faire des bulles lentes ; éviter une ébullition forte.
+Amener doucement au frémissement puis réduire la chaleur selon l'appareil choisi. Cuire 2 h 30 à 3 h sous couvercle. Vérifier au moins 74 °C à cœur dans les morceaux les plus épais. La sauce doit faire des bulles lentes ; éviter une ébullition forte.
 
 ### Gérer la garniture
 
