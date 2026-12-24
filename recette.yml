@@ -4,3 +4,9 @@ revision: main
 revision_effective: cuisine-commune.lock
 source: sources/recette.md
 sortie: recette-complete.md
+portions: 6 à 8
+marinade: 4 à 12 h
+cuisson: 2 h 30 à 3 h
+repos: 15 min
+aliment_saisie: la volaille
+apres_saisie: Réserver les morceaux.
