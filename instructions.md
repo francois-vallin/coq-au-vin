@@ -1,16 +1,15 @@
 ## Préparation
 
-### Mariner
+### Marinade au vin rouge
 
-Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni {{ var:marinade }} au frais. 
+{{ include:marinades/vin-rouge.md }}
 
 ### Saisir et mouiller
 
-1. Égoutter et éponger les morceaux.
-2. Faire revenir les lardons ; réserver.
-3. {{ include:techniques/saisie-parametree.md }}
-4. Ajouter les légumes, puis la farine ; cuire une minute.
-5. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
+1. Faire revenir les lardons ; réserver.
+1. {{ include:techniques/saisie-parametree.md }}
+1. Ajouter les légumes, puis la farine ; cuire une minute.
+1. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
 
 ### Braiser
 
