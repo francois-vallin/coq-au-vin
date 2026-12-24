@@ -2,7 +2,9 @@
 
 ## 1. Mariner et préparer le foyer
 
-Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. Le jour du service, obtenir des braises stables puis préparer une zone chaude et une zone de mijotage.
+Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. 
+
+{{ include:techniques/foyer.md }}
 
 ## 2. Saisir et mouiller
 
