@@ -1,6 +1,8 @@
 # Coq au vin
 
-Pour 6 à 8 personnes.
+**Portions :** 6 à 8 personnes
+
+**Marinade :** 4 à 12 h · **Cuisson :** 2 h 30 à 3 h · **Repos :** 15 min
 
 ## Ingrédients — 6 à 8 personnes
 
