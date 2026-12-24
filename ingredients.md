@@ -1,6 +1,6 @@
-# Nomenclature des ingrédients — 6 à 8 personnes
+## Ingrédients — 6 à 8 personnes
 
-## Base
+### Base
 
 - 1 coq de 2,5 à 3 kg, découpé, ou 2 poulets fermiers ;
 - 750 ml de vin rouge de Bourgogne ;
@@ -12,11 +12,11 @@
 - 30 g de beurre, 2 cuillères à soupe d’huile et 1 cuillère à soupe de farine ;
 - sel et poivre.
 
-## Optionnel
+### Optionnel
 
 - 2 cl de marc de Bourgogne pour le flambage ;
 - 250 ml de fond de volaille, selon la réduction recherchée.
 
-## Combustible
+### Combustible
 
 Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une chaleur douce pendant 4 heures.
