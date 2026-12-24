@@ -1,46 +1,59 @@
 # COQ-AU-VIN
 
-> Dossier de production gastronomique · braisage lent au bois ou au charbon
+# Nomenclature des ingrédients — 6 à 8 personnes
 
-## Objet
+## Base
 
-Ce dépôt formalise la production d’un coq au vin pour 6 à 8 convives. Le braisage est piloté comme une opération de précision : la viande, le vin et les braises doivent atteindre leur maturité sans que la sauce ni le feu ne prennent le contrôle du service.
+- 1 coq de 2,5 à 3 kg, découpé, ou 2 poulets fermiers ;
+- 750 ml de vin rouge de Bourgogne ;
+- 150 g de lardons fumés ;
+- 250 g de champignons de Paris ;
+- 16 petits oignons grelots ;
+- 2 carottes, 2 échalotes et 3 gousses d’ail ;
+- 1 bouquet garni ;
+- 30 g de beurre, 2 cuillères à soupe d’huile et 1 cuillère à soupe de farine ;
+- sel et poivre.
 
-## Périmètre de livraison
+## Optionnel
 
-| Élément | Spécification |
-| --- | --- |
-| Production | Coq au vin, garniture bourguignonne et sauce réduite |
-| Durée | 5 à 6 h, marinade et repos inclus |
-| Énergie | Cuisinière à bois ou foyer au charbon |
-| Service | Viande fondante, sauce nappante, garniture distincte |
+- 2 cl de marc de Bourgogne pour le flambage ;
+- 250 ml de fond de volaille, selon la réduction recherchée.
 
-## Feuille de route
+## Combustible
 
-1. Mariner les morceaux de coq avec le vin et les aromates.
-2. Stabiliser le foyer et saisir les pièces par fournées.
-3. Déglacer, mouiller et braiser à frémissement discret.
-4. Préparer séparément lardons, champignons et oignons grelots.
-5. Réduire la sauce, assembler puis laisser reposer avant le service.
+Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une chaleur douce pendant 4 heures.
 
-Consulter les [ingrédients](ingredients.md) et le [protocole opératoire](instructions.md).
+# Protocole opératoire — coq au vin
 
-## Indicateurs de qualité
+## 1. Mariner et préparer le foyer
 
-- Viande tendre, sans sécheresse ;
-- sauce brillante et concentrée, sans amertume ;
-- garniture conservant sa texture ;
-- braises suivies avec plus de constance qu’un calendrier de déploiement.
+Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. Le jour du service, obtenir des braises stables puis préparer une zone chaude et une zone de mijotage.
 
-## Sécurité
+## 2. Saisir et mouiller
 
-Les consignes du fabricant de l’appareil prévalent. Utiliser du bois sec non traité ou du charbon alimentaire, ventiler le lieu et ne jamais employer de charbon dans un espace clos.
+1. Égoutter et éponger les morceaux.
+2. Faire revenir les lardons ; réserver.
+3. Saisir la volaille par fournées dans la cocotte.
+4. Ajouter les légumes, puis la farine ; cuire une minute.
+5. Déglacer avec le vin de marinade, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
 
-## Licence
+## 3. Braiser
 
-Le contenu est proposé sous [CC BY 4.0](LICENSE) : partage et adaptation autorisés avec attribution.
+Amener doucement au frémissement puis déplacer la cocotte vers la zone douce. Cuire 2 h 30 à 3 h sous couvercle. La sauce doit faire des bulles lentes ; une ébullition franche est un échec de conduite thermique, pas un gain de performance.
+
+## 4. Gérer la garniture
+
+Poêler séparément champignons et oignons grelots au beurre. Les incorporer avec les lardons 30 minutes avant la fin afin qu’ils restent identifiables au service.
+
+## 5. Finaliser
+
+Retirer la viande et réduire la sauce à proximité de la zone chaude, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 minutes. Servir avec pommes vapeur, pâtes fraîches ou purée.
 
 ## Techniques communes
+
+Faire mariner au réfrigérateur, dans un récipient alimentaire couvert. Égoutter et éponger la viande avant de la saisir. Réserver la marinade selon la recette et la porter à ébullition avant de poursuivre la cuisson.
+
+Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
 
 Maintenir un très léger frémissement, sans ébullition violente. Adapter la durée à la recette et à la tendreté de la viande.
 
