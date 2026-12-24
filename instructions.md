@@ -21,4 +21,8 @@ Poêler séparément champignons et oignons grelots au beurre. Les incorporer av
 
 ### Finaliser
 
-Retirer la viande et réduire la sauce à chaleur plus vive, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer {{ var:repos }}. Servir avec pommes vapeur, pâtes fraîches ou purée.
+Retirer la viande. {{ include:techniques/reduction.md }} Remettre les éléments, rectifier l’assaisonnement puis laisser reposer hors du feu pendant {{ var:repos }}. Servir avec pommes vapeur, pâtes fraîches ou purée.
+
+## Conservation et réchauffage
+
+{{ include:securite/conservation.md }}
