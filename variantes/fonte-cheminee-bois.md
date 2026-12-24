@@ -1,0 +1,69 @@
+# Coq au vin
+
+**Portions :** 6 à 8 personnes
+
+**Marinade :** 4 à 12 h · **Cuisson :** 2 h 30 à 3 h · **Repos :** 15 min
+
+## Ingrédients
+
+### Base
+
+- 1 coq de 2,5 à 3 kg, découpé, ou 2 poulets fermiers ;
+- 750 ml de vin rouge de Bourgogne ;
+- 150 g de lardons fumés ;
+- 250 g de champignons de Paris ;
+- 16 petits oignons grelots ;
+- 2 carottes, 2 échalotes et 3 gousses d’ail ;
+- 1 bouquet garni ;
+- 30 g de beurre, 2 cuillères à soupe d’huile et 1 cuillère à soupe de farine ;
+- sel et poivre.
+
+### Optionnel
+
+- 2 cl de marc de Bourgogne pour le flambage ;
+- 250 ml de fond de volaille, selon la réduction recherchée.
+
+## Matériel
+
+- Cocotte en fonte ou récipient inox avec couvercle, selon le mode de cuisson.
+- Couteau, planche, cuillère et ustensiles adaptés à la chaleur.
+
+## Mode de cuisson choisi
+
+Cheminee · bois · fonte
+
+### Dans la cheminée à bois
+
+Dans une cheminée adaptée à la cuisson, préparer un lit de braises de bois sec non traité, sans flammes vives. Poser une cocotte en fonte conçue pour le feu direct sur des braises stables. Ajuster la chaleur en déplaçant la cocotte ou en répartissant les braises autour de sa base. Ne déposer des braises sur le couvercle que si celui-ci est conçu pour cet usage. Surveiller constamment le foyer et contrôler le frémissement et le liquide. Employer des outils longs et des protections thermiques.
+
+### Sécurité
+
+Utiliser uniquement le combustible autorisé par le fabricant de l'appareil. Le charbon minéral est réservé aux appareils conçus pour lui, raccordés à une évacuation adaptée ; ne jamais l'utiliser comme charbon de barbecue. Le charbon de bois est réservé aux appareils adaptés, jamais aux barbecues ou braseros en espace clos. Assurer ventilation, tirage et entretien des conduits ; prévoir un détecteur de monoxyde de carbone. Ne jamais laisser un foyer ouvert sans surveillance.
+
+## Préparation
+
+### Mariner et préparer le foyer
+
+Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 h au frais. 
+
+### Saisir et mouiller
+
+1. Égoutter et éponger les morceaux.
+2. Faire revenir les lardons ; réserver.
+3. Saisir la volaille par petites fournées, sans entasser les morceaux. Réserver les morceaux.
+4. Ajouter les légumes, puis la farine ; cuire une minute.
+5. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
+
+### Braiser
+
+Amener doucement au frémissement puis réduire la chaleur selon l'appareil choisi. Cuire 2 h 30 à 3 h sous couvercle. La sauce doit faire des bulles lentes ; éviter une ébullition forte.
+
+### Gérer la garniture
+
+Poêler séparément champignons et oignons grelots au beurre. Les incorporer avec les lardons 30 minutes avant la fin afin qu’ils restent identifiables au service.
+
+### Finaliser
+
+Retirer la viande et réduire la sauce à chaleur plus vive, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 min. Servir avec pommes vapeur, pâtes fraîches ou purée.
+
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).

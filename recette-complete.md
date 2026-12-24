@@ -84,3 +84,5 @@ Poêler séparément champignons et oignons grelots au beurre. Les incorporer av
 ### Finaliser
 
 Retirer la viande et réduire la sauce à chaleur plus vive, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 min. Servir avec pommes vapeur, pâtes fraîches ou purée.
+
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
