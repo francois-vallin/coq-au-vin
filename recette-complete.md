@@ -27,7 +27,10 @@ Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une 
 
 ## 1. Mariner et préparer le foyer
 
-Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. Le jour du service, obtenir des braises stables puis préparer une zone chaude et une zone de mijotage.
+Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. 
+
+Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
+Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage. Préparer une réserve de combustible et éviter de poser la cocotte sur un feu instable ou chargé de fumée.
 
 ## 2. Saisir et mouiller
 
@@ -57,8 +60,6 @@ Saisir les morceaux par petites fournées dans une cocotte chaude, sans les enta
 
 Maintenir un très léger frémissement, sans ébullition violente. Adapter la durée à la recette et à la tendreté de la viande.
 
-Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
+Utiliser du bois sec non traité. Stabiliser le foyer et ajuster la chauffe.
 
-Utiliser du bois sec non traité dans un appareil prévu pour cet usage. Stabiliser le foyer et ajuster la chauffe en respectant les consignes du fabricant.
-
-Utiliser du charbon adapté à la cuisson dans un appareil prévu à cet effet. Ne jamais utiliser un barbecue ou brasero au charbon dans un espace clos. Respecter les consignes de ventilation et du fabricant.
+Utiliser du charbon adapté à la cuisson.
