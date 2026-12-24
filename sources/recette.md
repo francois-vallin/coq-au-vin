@@ -1,16 +1,12 @@
-# COQ-AU-VIN
+# Coq au vin
+
+Pour 6 à 8 personnes.
 
 {{ include:local:ingredients.md }}
 
 {{ include:local:instructions.md }}
 
-## Techniques communes
-
-{{ include:techniques/marinade.md }}
-
-{{ include:techniques/saisie.md }}
-
-{{ include:techniques/mijotage.md }}
+## Sécurité du foyer
 
 {{ include:energie/bois.md }}
 
