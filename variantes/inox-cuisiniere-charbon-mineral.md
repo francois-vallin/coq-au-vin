@@ -69,6 +69,10 @@ Poêler séparément champignons et oignons grelots au beurre. Les incorporer av
 
 ### Finaliser
 
-Retirer la viande et réduire la sauce à chaleur plus vive, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 min. Servir avec pommes vapeur, pâtes fraîches ou purée.
+Retirer la viande. Si nécessaire, réduire la sauce à découvert en augmentant modérément la chaleur. Surveiller et remuer pour éviter qu'elle n'attache. Remettre les éléments, rectifier l’assaisonnement puis laisser reposer hors du feu pendant 15 min. Servir avec pommes vapeur, pâtes fraîches ou purée.
+
+## Conservation et réchauffage
+
+Répartir rapidement les restes en petites portions dans des récipients propres. Réfrigérer dans les deux heures suivant la cuisson, à 4 °C maximum, et consommer dans les trois jours. Réchauffer uniquement la portion nécessaire jusqu'à ce qu'elle soit bien chaude à cœur (au moins 74 °C). Ne pas laisser refroidir une grande cocotte pendant toute la nuit à température ambiante.
 
 [Consulter les variantes par appareil, énergie et récipient](README.md).
