@@ -1,8 +1,10 @@
-# COQ-AU-VIN
+# Coq au vin
 
-# Nomenclature des ingrédients — 6 à 8 personnes
+Pour 6 à 8 personnes.
 
-## Base
+## Ingrédients — 6 à 8 personnes
+
+### Base
 
 - 1 coq de 2,5 à 3 kg, découpé, ou 2 poulets fermiers ;
 - 750 ml de vin rouge de Bourgogne ;
@@ -14,52 +16,46 @@
 - 30 g de beurre, 2 cuillères à soupe d’huile et 1 cuillère à soupe de farine ;
 - sel et poivre.
 
-## Optionnel
+### Optionnel
 
 - 2 cl de marc de Bourgogne pour le flambage ;
 - 250 ml de fond de volaille, selon la réduction recherchée.
 
-## Combustible
+### Combustible
 
 Prévoir bois sec non traité ou charbon de bois alimentaire pour maintenir une chaleur douce pendant 4 heures.
 
-# Protocole opératoire — coq au vin
+## Préparation
 
-## 1. Mariner et préparer le foyer
+### 1. Mariner et préparer le foyer
 
 Mariner la volaille avec le vin, les carottes, les échalotes, l’ail et le bouquet garni 4 à 12 heures au frais. 
 
 Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
 Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage. Préparer une réserve de combustible et éviter de poser la cocotte sur un feu instable ou chargé de fumée.
 
-## 2. Saisir et mouiller
+### 2. Saisir et mouiller
 
 1. Égoutter et éponger les morceaux.
 2. Faire revenir les lardons ; réserver.
-3. Saisir la volaille par fournées dans la cocotte.
+3. Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
 4. Ajouter les légumes, puis la farine ; cuire une minute.
-5. Déglacer avec le vin de marinade, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
+5. Déglacer avec le vin de marinade, porter à ébullition, remettre la viande et couvrir presque à hauteur avec le vin et, si besoin, le fond.
 
-## 3. Braiser
+### 3. Braiser
 
-Amener doucement au frémissement puis déplacer la cocotte vers la zone douce. Cuire 2 h 30 à 3 h sous couvercle. La sauce doit faire des bulles lentes ; une ébullition franche est un échec de conduite thermique, pas un gain de performance.
+Amener doucement au frémissement puis déplacer la cocotte vers la zone douce. Cuire 2 h 30 à 3 h sous couvercle. La sauce doit faire des bulles lentes ; éviter une ébullition forte.
 
-## 4. Gérer la garniture
+### 4. Gérer la garniture
 
 Poêler séparément champignons et oignons grelots au beurre. Les incorporer avec les lardons 30 minutes avant la fin afin qu’ils restent identifiables au service.
 
-## 5. Finaliser
+### 5. Finaliser
 
 Retirer la viande et réduire la sauce à proximité de la zone chaude, sous surveillance. Remettre les éléments, rectifier l’assaisonnement et laisser reposer 15 minutes. Servir avec pommes vapeur, pâtes fraîches ou purée.
 
-## Techniques communes
+## Sécurité du foyer
 
-Faire mariner au réfrigérateur, dans un récipient alimentaire couvert. Égoutter et éponger la viande avant de la saisir. Réserver la marinade selon la recette et la porter à ébullition avant de poursuivre la cuisson.
+Utiliser du bois sec non traité dans une cuisinière prévue pour cet usage. Respecter les consignes du fabricant.
 
-Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
-
-Maintenir un très léger frémissement, sans ébullition violente. Adapter la durée à la recette et à la tendreté de la viande.
-
-Utiliser du bois sec non traité. Stabiliser le foyer et ajuster la chauffe.
-
-Utiliser du charbon adapté à la cuisson.
+Utiliser du charbon adapté à la cuisson dans un appareil prévu à cet effet. Ne jamais utiliser un barbecue ou un brasero au charbon dans un espace clos : risque mortel de monoxyde de carbone. Respecter les consignes du fabricant.
